@@ -1,0 +1,261 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:  Verdana, sans-serif;
+}
+body{
+    margin: auto;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+}
+
+.main{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(87, 0, 0);
+    width: 1440px;
+    height: 2400px;
+    color: #8a4646;
+}
+
+header{
+    width:86% ;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+
+}
+
+nav{
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 150px;
+}
+
+.nav-bar{
+
+    max-width: 900px;
+    min-width: 800px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ol{
+    max-width:609px;
+    min-width: 580px;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    font-size: 20px;
+}
+
+
+
+.social{
+    width: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.social> img{
+    width: 30px;
+}
+
+
+main{
+    width: 86%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.guitar{
+    width:100% ;
+    height: 580px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.skelet{
+    width: 500px;
+}
+
+.skelet h1{
+    font-size: 50px;
+    color: rgb(158, 78, 78);
+}
+
+.skelet h1 em{
+    color: rgb(54, 0, 0);
+}
+
+.guitar img{
+    width: 550px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center 27%;
+    border:solid 4px black;
+}
+
+.Hwang{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.Yuni{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 25px;
+}
+
+.Yuni h1{
+    color:rgb(46, 8, 8);
+    font-size: 48px;
+}
+
+.Yuni p{
+    font-size: 32px;
+}
+
+.webs{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(6,1px);
+    gap: 18%;
+}
+
+.webs img{
+    width: 120px;
+    /* height: 120px; */
+    object-fit: cover;
+
+}
+
+.projects{
+    width: 100%;
+    margin-top: 160px;
+}
+
+.SKG{
+    margin-top: 100px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2%;
+    row-gap: 5%;
+}
+
+.project{
+       width: 375px;
+    height: 300px;
+    background-color: rgb(36, 36, 36);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3S;
+
+}
+
+.project:hover {
+    box-shadow: 4px 4px 10px 2px rgb(136, 58, 58);
+    transform: translateY(-10px);
+
+}
+
+.project img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius:20px 20px 0 0;
+}
+
+.links{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.links p img{
+    width: 20px;
+    height: 20px;
+}
+
+.links p{
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+}
+
+.links p a{
+    color: white;
+}
+
+.text{
+    margin-top: 15px;
+    width: 84%;
+    height: 45%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.text a{
+    color: rgb(134, 134, 134);
+    text-decoration: none;
+}
+
+.text a:hover{
+    color: rgb(110, 55, 55);
+}
+
+footer{
+    margin-top: 150px;
+    width: 86%;
+}
+
+.f1{
+    width: 100%;
+    height: 130px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #575757;
+}
+
+.contacts{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.f2{
+    width: 100%;
+    height: 130px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.under{
+    width: 100%;
+    max-width: none;
+    min-width: none;
+}
